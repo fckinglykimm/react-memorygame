@@ -1,0 +1,16 @@
+h1{
+  font-weight: bold;
+  font-size: 2.5rem;
+  margin: 0;
+}
+.App {
+  text-align: center;
+  width: 100%;
+}
+.app-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}

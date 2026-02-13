@@ -1,0 +1,40 @@
+.header{
+    background: linear-gradient(135deg, #393939 0%, #424242 100%);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.header-info{
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+span{
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff8a00, #e52e71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: background 0.3s ease;
+}
+span:hover{
+    background: linear-gradient(90deg, #da4e81, #ff8a00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.1);
+}
+.reset-button{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background: linear-gradient(90deg, #ff8a00, #da4e81);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.reset-button:hover{
+    box-shadow: #a39f9f 0px 0px 10px;
+    transform: scale(1.05);
+}
